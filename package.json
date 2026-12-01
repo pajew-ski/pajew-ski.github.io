@@ -11,7 +11,7 @@
     "check": "npm run check:site && npm run check:lighthouse"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.12.1",
+    "@axe-core/playwright": "^4.14.1",
     "@lhci/cli": "^0.16.1",
     "@mozilla/readability": "^0.6.0",
     "jsdom": "^31.0.1",
